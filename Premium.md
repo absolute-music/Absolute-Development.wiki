@@ -21,4 +21,4 @@ Benefits For Premium
 5. Premium bot support(dm absolute zero)
 
 
-Get your 24 hours membership now by [https://discordbots.org/bot/583835501744881664/vote](voting) for us.
+Get your 24 hours membership now by [voting](https://discordbots.org/bot/583835501744881664/vote) for us.
